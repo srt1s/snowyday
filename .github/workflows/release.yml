@@ -13,9 +13,9 @@ jobs:
       matrix:
         include:
           - rid: win-x64
-            artifact: ChristmasSnow-win-x64.exe
+            artifact: SnowyDay-win-x64.exe
           - rid: win-arm64
-            artifact: ChristmasSnow-win-arm64.exe
+            artifact: SnowyDay-win-arm64.exe
 
     steps:
       - uses: actions/checkout@v4
@@ -26,8 +26,8 @@ jobs:
 
       - name: Publish ${{ matrix.rid }}
         run: |
-          dotnet publish ChristmasSnow.csproj -c Release -r ${{ matrix.rid }} --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=None -p:DebugSymbols=false -o publish/${{ matrix.rid }}
-          Move-Item publish/${{ matrix.rid }}/ChristmasSnow.exe publish/${{ matrix.artifact }}
+          dotnet publish SnowyDay.csproj -c Release -r ${{ matrix.rid }} --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=None -p:DebugSymbols=false -o publish/${{ matrix.rid }}
+          Move-Item publish/${{ matrix.rid }}/SnowyDay.exe publish/${{ matrix.artifact }}
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4

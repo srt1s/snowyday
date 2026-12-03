@@ -1,7 +1,7 @@
 using System.Runtime.InteropServices;
 using System.Text;
 
-namespace ChristmasSnow;
+namespace SnowyDay;
 
 public static class Win32Interop
 {

@@ -8,9 +8,9 @@ $ErrorActionPreference = "Stop"
 $selfContained = if ($FrameworkDependent) { "false" } else { "true" }
 $outDir = Join-Path $PSScriptRoot "dist\$Runtime"
 
-Write-Host "Building ChristmasSnow ($Runtime, self-contained=$selfContained)..." -ForegroundColor Cyan
+Write-Host "Building SnowyDay ($Runtime, self-contained=$selfContained)..." -ForegroundColor Cyan
 
-dotnet publish (Join-Path $PSScriptRoot "ChristmasSnow.csproj") `
+dotnet publish (Join-Path $PSScriptRoot "SnowyDay.csproj") `
     -c Release `
     -r $Runtime `
     --self-contained $selfContained `
@@ -20,4 +20,4 @@ dotnet publish (Join-Path $PSScriptRoot "ChristmasSnow.csproj") `
     -p:DebugSymbols=false `
     -o $outDir
 
-Write-Host "Done: $outDir\ChristmasSnow.exe" -ForegroundColor Green
+Write-Host "Done: $outDir\SnowyDay.exe" -ForegroundColor Green

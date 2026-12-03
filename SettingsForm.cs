@@ -1,7 +1,7 @@
 using System.Drawing;
 using System.Windows.Forms;
 
-namespace ChristmasSnow;
+namespace SnowyDay;
 
 internal sealed class SettingsForm : Form
 {
@@ -42,7 +42,7 @@ internal sealed class SettingsForm : Form
         _onClearSnow = onClearSnow;
         _onConfigChanged = onConfigChanged;
 
-        Text = Tr ? "Christmas Snow — Yılbaşı Kar Ayarları" : "Christmas Snow — Settings";
+        Text = Tr ? "SnowyDay — Kar & Yılbaşı Ayarları" : "SnowyDay — Settings";
         FormBorderStyle = FormBorderStyle.FixedDialog;
         MaximizeBox = false;
         MinimizeBox = true;
@@ -73,7 +73,7 @@ internal sealed class SettingsForm : Form
 
         var title = new Label
         {
-            Text = Tr ? "❄  Christmas Vibes & Canlı Kar" : "❄  Christmas Vibes & Live Snow",
+            Text = Tr ? "❄  SnowyDay — Canlı Kar & Christmas Vibes" : "❄  SnowyDay — Live Snow & Christmas Vibes",
             Font = new Font("Segoe UI Semibold", 13.5f),
             ForeColor = Color.FromArgb(255, 223, 130),
             AutoSize = true,

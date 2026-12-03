@@ -1,4 +1,4 @@
-# Christmas Snow ❄️🎄
+# SnowyDay ❄️🎄
 
 Windows 10/11 masaüstüne **GPU hızlandırmalı, VSync senkronlu canlı kar yağışı**, **pencerelerin üstünde gerçekçi kar birikimi** ve **yılbaşı ışıkları** getiren hafif, tıklama geçirgen (click-through) tek dosya masaüstü uygulaması.
 
@@ -22,7 +22,7 @@ Windows 10/11 masaüstüne **GPU hızlandırmalı, VSync senkronlu canlı kar ya
 ## Nasıl Kullanılır? / How to Use
 
 ### 1. İndir ve Çalıştır (Kurulum Gerektirmez)
-1. [Releases](../../releases) sayfasından `ChristmasSnow-win-x64.exe` (veya ARM64 cihazlar için `ChristmasSnow-win-arm64.exe`) dosyasını indirin.
+1. [Releases](../../releases) sayfasından `SnowyDay-win-x64.exe` (veya ARM64 cihazlar için `SnowyDay-win-arm64.exe`) dosyasını indirin.
 2. Çift tıklayarak çalıştırın — herhangi bir kurulum veya .NET runtime gerektirmez.
 3. Program çalıştığında sağ alttaki **sistem tepsisinde (saat yanı)** çam ağacı ikonu belirir:
    - **Sağ tık:** Kar yoğunluğu (*Hafif / Orta / Yoğun / Tipi*), yılbaşı ışıkları teması, pencere üstü kar, tam ekranda gizle, biriken karları temizle, duraklat ve **İzleri Temizle ve Çık**.
@@ -38,11 +38,11 @@ Gereksinim: **.NET 8 SDK** (Windows 10/11)
 git clone https://github.com/srt1s/snowyday.git
 cd snowyday
 
-# Tek dosya taşınabilir (self-contained) .exe oluşturur:
+# Tek dosya taşınabilir (self-contained) SnowyDay.exe oluşturur:
 .\build.ps1
 ```
 
-Çıktı dosyası `dist\win-x64\ChristmasSnow.exe` konumunda oluşur.
+Çıktı dosyası `dist\win-x64\SnowyDay.exe` konumunda oluşur.
 
 İsteğe bağlı parametreler:
 ```powershell

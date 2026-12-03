@@ -2,7 +2,7 @@ using System.Globalization;
 using System.Text.Json;
 using Microsoft.Win32;
 
-namespace ChristmasSnow;
+namespace SnowyDay;
 
 public enum LightTheme
 {
@@ -37,10 +37,10 @@ public sealed class AppConfig
         CultureInfo.CurrentUICulture.TwoLetterISOLanguageName.Equals("tr", StringComparison.OrdinalIgnoreCase);
 
     private static readonly string ConfigDir =
-        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "ChristmasSnow");
+        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "SnowyDay");
     private static readonly string ConfigPath = Path.Combine(ConfigDir, "config.json");
     private const string RunRegistryKey = @"Software\Microsoft\Windows\CurrentVersion\Run";
-    private const string AppRegName = "ChristmasSnowOverlay";
+    private const string AppRegName = "SnowyDayOverlay";
 
     public static AppConfig Load()
     {

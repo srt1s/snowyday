@@ -1,9 +1,9 @@
 using System.Diagnostics;
 using System.Runtime.InteropServices;
 using System.Text;
-using static ChristmasSnow.Win32Interop;
+using static SnowyDay.Win32Interop;
 
-namespace ChristmasSnow;
+namespace SnowyDay;
 
 public sealed class TrackedWindow
 {

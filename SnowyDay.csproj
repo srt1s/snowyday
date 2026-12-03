@@ -8,8 +8,8 @@
     <Nullable>enable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
-    <AssemblyName>ChristmasSnow</AssemblyName>
-    <RootNamespace>ChristmasSnow</RootNamespace>
+    <AssemblyName>SnowyDay</AssemblyName>
+    <RootNamespace>SnowyDay</RootNamespace>
     <Version>1.0.0</Version>
     <Authors>srt1s</Authors>
     <Description>Universal live desktop snowfall, window-edge snow accumulation, and Christmas vibes overlay for Windows 10/11</Description>

@@ -4,20 +4,20 @@ using System.Drawing.Drawing2D;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
-namespace ChristmasSnow;
+namespace SnowyDay;
 
 internal static class Program
 {
     [STAThread]
     private static void Main(string[] args)
     {
-        using var mutex = new Mutex(true, "ChristmasSnow_SingleInstance_Mutex_v1", out bool createdNew);
+        using var mutex = new Mutex(true, "SnowyDay_SingleInstance_Mutex_v1", out bool createdNew);
         if (!createdNew)
         {
             string msg = AppConfig.IsTurkish
-                ? "Christmas Snow zaten arka planda çalışıyor! Sağ alttaki sistem tepsisinden ayarlara ulaşabilirsiniz."
-                : "Christmas Snow is already running! Check the system tray icon in the bottom-right corner.";
-            MessageBox.Show(msg, "Christmas Snow", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                ? "SnowyDay zaten arka planda çalışıyor! Sağ alttaki sistem tepsisinden ayarlara ulaşabilirsiniz."
+                : "SnowyDay is already running! Check the system tray icon in the bottom-right corner.";
+            MessageBox.Show(msg, "SnowyDay", MessageBoxButtons.OK, MessageBoxIcon.Information);
             return;
         }
 
@@ -31,7 +31,7 @@ internal static class Program
             if (enableLog && e.ExceptionObject is Exception ex) LogError(ex);
         };
 
-        using var host = new ChristmasSnowApplicationContext();
+        using var host = new SnowyDayApplicationContext();
         Application.Run(host);
     }
 
@@ -39,7 +39,7 @@ internal static class Program
     {
         try
         {
-            string dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "ChristmasSnow");
+            string dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "SnowyDay");
             Directory.CreateDirectory(dir);
             File.AppendAllText(Path.Combine(dir, "error.log"), $"[{DateTime.Now:O}] {ex}\n\n");
         }
@@ -49,7 +49,7 @@ internal static class Program
     }
 }
 
-internal sealed class ChristmasSnowApplicationContext : ApplicationContext
+internal sealed class SnowyDayApplicationContext : ApplicationContext
 {
     private readonly AppConfig _config;
     private readonly SnowSimulation _simulation;
@@ -68,7 +68,7 @@ internal sealed class ChristmasSnowApplicationContext : ApplicationContext
 
     private static bool Tr => AppConfig.IsTurkish;
 
-    public ChristmasSnowApplicationContext()
+    public SnowyDayApplicationContext()
     {
         _config = AppConfig.Load();
         _simulation = new SnowSimulation(_config);
@@ -77,7 +77,7 @@ internal sealed class ChristmasSnowApplicationContext : ApplicationContext
         _trayIcon = new NotifyIcon
         {
             Icon = _appIcon,
-            Text = Tr ? "Christmas Snow — Canlı Yılbaşı Kar Yağışı" : "Christmas Snow — Live Desktop Snowfall",
+            Text = Tr ? "SnowyDay — Canlı Yılbaşı Kar Yağışı" : "SnowyDay — Live Desktop Snowfall",
             Visible = true,
             ContextMenuStrip = BuildTrayMenu()
         };
@@ -91,7 +91,7 @@ internal sealed class ChristmasSnowApplicationContext : ApplicationContext
         var renderThread = new Thread(RenderLoopThread)
         {
             IsBackground = true,
-            Name = "ChristmasSnow_VSyncTimer",
+            Name = "SnowyDay_VSyncTimer",
             Priority = ThreadPriority.AboveNormal
         };
         renderThread.Start();

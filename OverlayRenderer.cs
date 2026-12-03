@@ -16,7 +16,7 @@ using D3D11 = Vortice.Direct3D11.D3D11;
 using DComp = Vortice.DirectComposition.DComp;
 using PixelFormat = Vortice.DCommon.PixelFormat;
 
-namespace ChristmasSnow;
+namespace SnowyDay;
 
 internal sealed class MonitorOverlayForm : NativeWindow, IDisposable
 {
