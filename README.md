@@ -35,8 +35,8 @@ Windows 10/11 masaüstüne **GPU hızlandırmalı, VSync senkronlu canlı kar ya
 Gereksinim: **.NET 8 SDK** (Windows 10/11)
 
 ```powershell
-git clone https://github.com/srt1s/christmas-snow.git
-cd christmas-snow
+git clone https://github.com/srt1s/snowyday.git
+cd snowyday
 
 # Tek dosya taşınabilir (self-contained) .exe oluşturur:
 .\build.ps1
