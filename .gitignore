@@ -1,0 +1,13 @@
+bin/
+obj/
+dist/
+publish/
+.vs/
+*.user
+*.suo
+*.log
+*.pdb
+*.exe
+*.dll
+.DS_Store
+Thumbs.db
